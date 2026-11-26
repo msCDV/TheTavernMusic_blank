@@ -336,7 +336,7 @@ MonoBehaviour:
   Path: FMOD Studio/Tavern/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 638636465958434414
+  lastModified: 638645041277266892
   FileSizes:
   - Name: Desktop
     Value: 6206368
@@ -400,7 +400,7 @@ MonoBehaviour:
   - {fileID: -297460671244504612}
   StringsBanks:
   - {fileID: 2565381813284281791}
-  cacheTime: 638636465958444457
+  cacheTime: 638645041277266892
   cacheVersion: 131617
 --- !u!114 &567341133767377534
 MonoBehaviour:
@@ -500,7 +500,7 @@ MonoBehaviour:
   Path: FMOD Studio/Tavern/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 638636465958444457
+  lastModified: 638645041277266892
   FileSizes:
   - Name: Desktop
     Value: 1894

@@ -103,10 +103,10 @@ public class FMOD_Commands : MonoBehaviour
 
 
         // EMITTER
-        tavernEmitter_Music.SetParameter("Switch_parts", 0); // zmiana wartoœci parametrów typu labeled dla event emitterów
+        tavernEmitter.SetParameter("Switch_parts", 0); // zmiana wartoœci parametrów typu labeled dla event emitterów
                                                              // ENG - changing labeled parameter values for event emitters
-        tavernEmitter_Music.Play(); // w³¹czenie odtwarzania na emitterze // ENG - enableing playback on the emitter
-        tavernEmitter_Music.Stop(); // wy³¹czenie odtwarzania na emitterze // ENG - disabling playback on the emitter
+        tavernEmitter.Play(); // w³¹czenie odtwarzania na emitterze // ENG - enableing playback on the emitter
+        tavernEmitter.Stop(); // wy³¹czenie odtwarzania na emitterze // ENG - disabling playback on the emitter
     }
     #endregion
 }
